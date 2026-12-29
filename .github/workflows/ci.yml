@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          # 3.9 is EOL: no setup-python build resolves on Ubuntu 26.04 (ubuntu-latest).
+          - python-version: "3.9"
+            os: ubuntu-24.04
+          - python-version: "3.11"
+            os: ubuntu-latest
+          - python-version: "3.15.3"
+            os: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Run unit tests and skill validation
+        run: python3 -m unittest discover -s tests -v
+      - name: Smoke-test installer script dry-run
+        if: matrix.python-version == '3.11'
+        run: bash scripts/install.sh --scope project --target /tmp/pdl-smoke --agent all --dry-run

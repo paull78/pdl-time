@@ -1,0 +1,15 @@
+{
+  "name": "pdl-time",
+  "owner": {
+    "name": "Paolo"
+  },
+  "plugins": [
+    {
+      "name": "pdl-time",
+      "description": "Top-down Product Development Lifecycle skill for multi-agent alignment across Charter, Product Spec, Roadmap/Feature Specs, Implementation Plans, Decisions, Scoped Glossary, and Tier Ownership.",
+      "version": "0.1.0",
+      "category": "productivity",
+      "source": "./"
+    }
+  ]
+}

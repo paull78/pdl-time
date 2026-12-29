@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="546" viewBox="0 0 860 546" role="img" aria-label="pdl-time four-tier alignment stack with owners, decisions, and scoped glossary">
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#59636e"/></marker>
+  <marker id="arr-teal" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#0e7c86"/></marker>
+  <marker id="arr-rose" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#cf222e"/></marker>
+</defs>
+<text x="44" y="28" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#59636e">company</text>
+<line x1="44" y1="40" x2="44" y2="500" stroke="#59636e" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="44" y="526" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#59636e">code</text>
+<text x="66" y="270" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#59636e" transform="rotate(90 66 270)">upstream wins · exceptions require Overrides-Upper-Tier</text>
+<rect x="98" y="16" width="482" height="94" rx="12" fill="#8250df" fill-opacity="0.08" stroke="#8250df" stroke-opacity="0.45" stroke-width="1.5"/>
+<clipPath id="t1"><rect x="98" y="16" width="482" height="94" rx="12"/></clipPath>
+<rect x="98" y="16" width="6" height="94" fill="#8250df" clip-path="url(#t1)"/>
+<text x="120" y="44" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#8250df">Tier 1 · Charter</text>
+<text x="564" y="43" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#59636e">01-charter.md</text>
+<text x="120" y="70" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1f2328">Company goals, business model, and current stage</text>
+<text x="120" y="92" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e">Engineering Value Sliders · Testing Strategy · Non-Goals</text>
+<line x1="224" y1="112" x2="224" y2="140" stroke="#59636e" stroke-width="1.8" marker-end="url(#arr)"/>
+<text x="238" y="130" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="400" fill="#59636e">compile-header · charter:&lt;hash&gt;</text>
+<rect x="98" y="146" width="482" height="94" rx="12" fill="#0969da" fill-opacity="0.08" stroke="#0969da" stroke-opacity="0.45" stroke-width="1.5"/>
+<clipPath id="t2"><rect x="98" y="146" width="482" height="94" rx="12"/></clipPath>
+<rect x="98" y="146" width="6" height="94" fill="#0969da" clip-path="url(#t2)"/>
+<text x="120" y="174" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#0969da">Tier 2 · Product Spec</text>
+<text x="564" y="173" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#59636e">02-product-spec.md</text>
+<text x="120" y="200" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1f2328">Software purpose, target users, and system boundaries</text>
+<text x="120" y="222" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e">Product Invariants · Quality Gates · Inherited Alignment</text>
+<line x1="224" y1="242" x2="224" y2="270" stroke="#59636e" stroke-width="1.8" marker-end="url(#arr)"/>
+<text x="238" y="260" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="400" fill="#59636e">compile-header · charter + product</text>
+<rect x="98" y="276" width="482" height="96" rx="12" fill="#1a7f37" fill-opacity="0.08" stroke="#1a7f37" stroke-opacity="0.45" stroke-width="1.5"/>
+<clipPath id="t3"><rect x="98" y="276" width="482" height="96" rx="12"/></clipPath>
+<rect x="98" y="276" width="6" height="96" fill="#1a7f37" clip-path="url(#t3)"/>
+<text x="120" y="304" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1a7f37">Tier 3 · Roadmap &amp; Features</text>
+<text x="564" y="303" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#59636e">03-roadmap.md · features/</text>
+<text x="120" y="330" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1f2328">Verifiable milestones (M1, M2…) and PO feature specs</text>
+<text x="120" y="353" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e">Milestone Posture · AC-xx · Testing Strategy · Vocabulary:</text>
+<line x1="224" y1="374" x2="224" y2="402" stroke="#59636e" stroke-width="1.8" marker-end="url(#arr)"/>
+<text x="238" y="392" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="400" fill="#59636e">compile-header · all tiers + plan:&lt;hash&gt;</text>
+<rect x="98" y="408" width="482" height="118" rx="12" fill="#bc4c00" fill-opacity="0.08" stroke="#bc4c00" stroke-opacity="0.45" stroke-width="1.5"/>
+<clipPath id="t4"><rect x="98" y="408" width="482" height="118" rx="12"/></clipPath>
+<rect x="98" y="408" width="6" height="118" fill="#bc4c00" clip-path="url(#t4)"/>
+<text x="120" y="436" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#bc4c00">Tier 4 · Implementation Steps</text>
+<text x="564" y="435" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#59636e">plans/&lt;slug&gt;/step-NN-*.md</text>
+<text x="120" y="462" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1f2328">Self-contained coding slices for fresh sessions &amp; subagents</text>
+<text x="120" y="485" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e">Embedded Alignment Guardrail + uncapped ## Vocabulary</text>
+<text x="120" y="507" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e">Tests to write first · Files Touched · runnable ## Verify</text>
+<rect x="632" y="16" width="214" height="142" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="650" y="44" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1f2328">Owners &amp; Alerts</text>
+<text x="650" y="65" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#59636e">docs/pdl/alerts.md</text>
+<text x="650" y="92" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#1f2328">Optional Owner per tier</text>
+<text x="650" y="112" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e">warn | confirm edit gate</text>
+<text x="650" y="136" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#59636e">pdl.py check --strict</text>
+<line x1="584" y1="86" x2="626" y2="86" stroke="#59636e" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arr)"/>
+<rect x="632" y="184" width="214" height="148" rx="12" fill="#cf222e" fill-opacity="0.08" stroke="#cf222e" stroke-opacity="0.45" stroke-width="1.5"/>
+<clipPath id="r2"><rect x="632" y="184" width="214" height="148" rx="12"/></clipPath>
+<rect x="632" y="184" width="6" height="148" fill="#cf222e" clip-path="url(#r2)"/>
+<text x="652" y="212" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#cf222e">Decisions &amp; Gates</text>
+<text x="652" y="233" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#59636e">docs/pdl/decisions/</text>
+<text x="652" y="260" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#1f2328">Searchable DEC-NNN log</text>
+<text x="652" y="280" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e">Upper-Tier Conflict Gate</text>
+<text x="652" y="304" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#cf222e">Overrides pinned downward</text>
+<line x1="630" y1="258" x2="586" y2="258" stroke="#cf222e" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arr-rose)"/>
+<rect x="632" y="358" width="214" height="168" rx="12" fill="#0e7c86" fill-opacity="0.08" stroke="#0e7c86" stroke-opacity="0.45" stroke-width="1.5"/>
+<clipPath id="r3"><rect x="632" y="358" width="214" height="168" rx="12"/></clipPath>
+<rect x="632" y="358" width="6" height="168" fill="#0e7c86" clip-path="url(#r3)"/>
+<text x="652" y="386" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#0e7c86">Scoped Glossary</text>
+<text x="652" y="407" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#59636e">docs/pdl/glossary.md</text>
+<text x="652" y="434" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#1f2328">Optional canonical terms</text>
+<text x="652" y="454" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e">project-wide or single tier</text>
+<text x="652" y="474" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e">No overlapping scopes</text>
+<text x="652" y="502" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#0e7c86">glossary:&lt;hash&gt; drift</text>
+<path d="M 630 468 L 586 468" fill="none" stroke="#0e7c86" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arr-teal)"/>
+<path d="M 608 468 L 608 346 L 586 346" fill="none" stroke="#0e7c86" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arr-teal)"/>
+</svg>

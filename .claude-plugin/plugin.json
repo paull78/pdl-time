@@ -1,0 +1,20 @@
+{
+  "name": "pdl-time",
+  "version": "0.1.0",
+  "description": "Top-down Product Development Lifecycle skill for multi-agent alignment across Charter, Product Spec, Roadmap/Feature Specs, Implementation Plans, Decisions, Scoped Glossary, and Tier Ownership.",
+  "author": {
+    "name": "Paolo"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/paull78/pdl-time",
+  "repository": "https://github.com/paull78/pdl-time",
+  "keywords": [
+    "pdl",
+    "alignment",
+    "product-development-lifecycle",
+    "specs",
+    "roadmap",
+    "decisions",
+    "multi-agent"
+  ]
+}

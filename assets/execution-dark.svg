@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="330" viewBox="0 0 860 330" role="img" aria-label="pdl-time feature execution lifecycle from plan to archive with mid-build updates and safety stops">
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#9198a1"/></marker>
+  <marker id="arr-teal" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#39c5cf"/></marker>
+  <marker id="arr-rose" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#f85149"/></marker>
+</defs>
+
+<!-- Card 1: Plan -->
+<rect x="14" y="18" width="186" height="172" rx="12" fill="#a371f7" fill-opacity="0.10" stroke="#a371f7" stroke-opacity="0.50" stroke-width="1.5"/>
+<clipPath id="e1"><rect x="14" y="18" width="186" height="172" rx="12"/></clipPath>
+<rect x="14" y="18" width="6" height="172" fill="#a371f7" clip-path="url(#e1)"/>
+<text x="32" y="46" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#a371f7">1. Plan</text>
+<text x="32" y="65" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#9198a1">plans/&lt;slug&gt;/</text>
+<text x="32" y="96" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#f0f6fc">Slice into step-NN</text>
+<text x="32" y="119" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#f0f6fc">Embed guardrails</text>
+<text x="32" y="142" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#f0f6fc">Mark Needs &amp; ∥ pairs</text>
+<text x="32" y="168" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#9198a1">Approve &amp; stamp</text>
+
+<line x1="204" y1="104" x2="224" y2="104" stroke="#9198a1" stroke-width="1.8" marker-end="url(#arr)"/>
+
+<!-- Card 2: Resume -->
+<rect x="230" y="18" width="186" height="172" rx="12" fill="#4493f8" fill-opacity="0.10" stroke="#4493f8" stroke-opacity="0.50" stroke-width="1.5"/>
+<clipPath id="e2"><rect x="230" y="18" width="186" height="172" rx="12"/></clipPath>
+<rect x="230" y="18" width="6" height="172" fill="#4493f8" clip-path="url(#e2)"/>
+<text x="248" y="46" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#4493f8">2. Resume</text>
+<text x="248" y="65" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#9198a1">pdl.py status</text>
+<text x="248" y="96" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#f0f6fc">Sync INDEX &amp; git</text>
+<text x="248" y="119" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#f0f6fc">Keep dirty work</text>
+<text x="248" y="142" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#f0f6fc">Pick ready step(s)</text>
+<text x="248" y="168" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#9198a1">Safe across resets</text>
+
+<line x1="420" y1="104" x2="440" y2="104" stroke="#9198a1" stroke-width="1.8" marker-end="url(#arr)"/>
+
+<!-- Card 3: Build step -->
+<rect x="446" y="18" width="186" height="172" rx="12" fill="#f0883e" fill-opacity="0.10" stroke="#f0883e" stroke-opacity="0.50" stroke-width="1.5"/>
+<clipPath id="e3"><rect x="446" y="18" width="186" height="172" rx="12"/></clipPath>
+<rect x="446" y="18" width="6" height="172" fill="#f0883e" clip-path="url(#e3)"/>
+<text x="464" y="46" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#f0883e">3. Build step</text>
+<text x="464" y="65" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#9198a1">seq or ∥ worktrees</text>
+<text x="464" y="96" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#f0f6fc">Write checks first</text>
+<text x="464" y="119" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#f0f6fc">Code to guardrail</text>
+<text x="464" y="142" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#f0f6fc">Quote Verify output</text>
+<text x="464" y="168" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#9198a1">Commit step + INDEX</text>
+
+<line x1="636" y1="104" x2="656" y2="104" stroke="#9198a1" stroke-width="1.8" marker-end="url(#arr)"/>
+
+<!-- Card 4: Closeout -->
+<rect x="662" y="18" width="186" height="172" rx="12" fill="#3fb950" fill-opacity="0.10" stroke="#3fb950" stroke-opacity="0.50" stroke-width="1.5"/>
+<clipPath id="e4"><rect x="662" y="18" width="186" height="172" rx="12"/></clipPath>
+<rect x="662" y="18" width="6" height="172" fill="#3fb950" clip-path="url(#e4)"/>
+<text x="680" y="46" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#3fb950">4. Closeout</text>
+<text x="680" y="65" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#9198a1">pdl.py archive</text>
+<text x="680" y="96" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#f0f6fc">Full suite + --strict</text>
+<text x="680" y="119" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#f0f6fc">Promote DEC &amp; terms</text>
+<text x="680" y="142" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#f0f6fc">Mark feature done</text>
+<text x="680" y="168" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#9198a1">Move plan to archive/</text>
+
+<!-- Connectors to bottom cards -->
+<path d="M 490 192 L 490 214 L 320 214 L 320 232" fill="none" stroke="#39c5cf" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arr-teal)"/>
+<path d="M 107 236 L 107 196" fill="none" stroke="#39c5cf" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arr-teal)"/>
+<path d="M 588 192 L 588 232" fill="none" stroke="#f85149" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arr-rose)"/>
+
+<!-- Bottom Left: Mid-build update -->
+<rect x="14" y="236" width="402" height="76" rx="12" fill="#39c5cf" fill-opacity="0.10" stroke="#39c5cf" stroke-opacity="0.50" stroke-width="1.5"/>
+<clipPath id="eb1"><rect x="14" y="236" width="402" height="76" rx="12"/></clipPath>
+<rect x="14" y="236" width="6" height="76" fill="#39c5cf" clip-path="url(#eb1)"/>
+<text x="34" y="262" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#39c5cf">Mid-build plan update</text>
+<text x="34" y="283" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#f0f6fc">Edit [ ] pending steps only; never rewrite [x] done steps.</text>
+<text x="34" y="301" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#9198a1">Re-check Needs &amp; AC coverage, re-stamp, and resume.</text>
+
+<!-- Bottom Right: Safety stops -->
+<rect x="446" y="236" width="402" height="76" rx="12" fill="#f85149" fill-opacity="0.10" stroke="#f85149" stroke-opacity="0.50" stroke-width="1.5"/>
+<clipPath id="eb2"><rect x="446" y="236" width="402" height="76" rx="12"/></clipPath>
+<rect x="446" y="236" width="6" height="76" fill="#f85149" clip-path="url(#eb2)"/>
+<text x="466" y="262" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f85149">Safety stops</text>
+<text x="466" y="283" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#f0f6fc">3 failed tries -&gt; mark [!] in INDEX, stop, and report.</text>
+<text x="466" y="301" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#9198a1">Rule conflict -&gt; halt, ask human, log DEC-NNN override.</text>
+</svg>
